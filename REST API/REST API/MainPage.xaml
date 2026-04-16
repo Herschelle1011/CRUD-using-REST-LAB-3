@@ -1,0 +1,180 @@
+﻿<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:vm="clr-namespace:REST_API.ViewModels"
+             xmlns:model="clr-namespace:REST_API.Model"
+             x:Class="REST_API.MainPage"
+             Title=""
+             BackgroundColor="#1A1A1A">
+
+
+    <Grid RowDefinitions="Auto,Auto,*" Padding="20" RowSpacing="16">
+
+        <!-- HEADER -->
+        <Grid Grid.Row="0" ColumnDefinitions="*,Auto">
+            <VerticalStackLayout Spacing="2">
+                <Label Text="📋 Event Workflow"
+                       FontSize="26"
+                       FontAttributes="Bold"
+                       TextColor="#F5C518"/>
+                <Label Text="Manage your active events."
+                       FontSize="13"
+                       TextColor="#888888"/>
+            </VerticalStackLayout>
+
+            <!-- ARCHIVE BUTTON -->
+            <Button Grid.Column="1"
+                    Text="🗄 Archive"
+                    Command="{Binding GoToArchiveCommand}"
+                    BackgroundColor="#2A2A2A"
+                    TextColor="#F5C518"
+                    BorderColor="#F5C518"
+                    BorderWidth="1.5"
+                    CornerRadius="12"
+                    FontSize="13"
+                    HeightRequest="44"
+                    WidthRequest="105"/>
+        </Grid>
+
+        <!-- SEARCH + ADD -->
+        <Grid Grid.Row="1" ColumnDefinitions="*,Auto" ColumnSpacing="10">
+            <Frame BackgroundColor="#2A2A2A"
+                   CornerRadius="12"
+                   Padding="10,0"
+                   BorderColor="#3A3A3A">
+                <SearchBar Placeholder="Search events..."
+                           PlaceholderColor="#666666"
+                           TextColor="White"
+                           BackgroundColor="Transparent"
+                           Text="{Binding SearchText}"
+                           CancelButtonColor="#F5C518"/>
+            </Frame>
+
+            <Button Grid.Column="1"
+                    Text="+ Add"
+                    Command="{Binding GoToCreateCommand}"
+                    BackgroundColor="#F5C518"
+                    TextColor="#1A1A1A"
+                    FontAttributes="Bold"
+                    CornerRadius="12"
+                    HeightRequest="50"
+                    WidthRequest="80"/>
+        </Grid>
+
+        <!-- EVENT LIST -->
+        <CollectionView Grid.Row="2"
+                        ItemsSource="{Binding Events}">
+            <CollectionView.EmptyView>
+                <VerticalStackLayout HorizontalOptions="Center"
+                                     VerticalOptions="Center"
+                                     Spacing="8"
+                                     Margin="0,60,0,0">
+                    <Label Text="📭"
+                           FontSize="48"
+                           HorizontalOptions="Center"/>
+                    <Label Text="No active events."
+                           TextColor="#666666"
+                           HorizontalOptions="Center"/>
+                </VerticalStackLayout>
+            </CollectionView.EmptyView>
+
+            <CollectionView.ItemTemplate>
+                <DataTemplate x:DataType="model:Events">
+                    <Frame CornerRadius="14"
+                           Padding="16"
+                           BackgroundColor="#242424"
+                           BorderColor="#333333"
+                           Margin="0,6,0,0">
+                        <VerticalStackLayout Spacing="6">
+
+                            <!-- Title + Status Badge -->
+                            <Grid ColumnDefinitions="*,Auto">
+                                <Label Text="{Binding EventTitle}"
+                                       FontSize="17"
+                                       FontAttributes="Bold"
+                                       TextColor="White"/>
+                                <Frame Grid.Column="1"
+                                       BackgroundColor="#2E2A00"
+                                       BorderColor="#F5C518"
+                                       CornerRadius="8"
+                                       Padding="8,4">
+                                    <Label Text="{Binding Status}"
+                                           FontSize="11"
+                                           TextColor="#F5C518"
+                                           FontAttributes="Bold"/>
+                                </Frame>
+                            </Grid>
+
+                            <!-- Venue -->
+                            <Label FontSize="13">
+                                <Label.FormattedText>
+                                    <FormattedString>
+                                        <Span Text="📍 " TextColor="#F5C518"/>
+                                        <Span Text="{Binding Venue}" TextColor="#AAAAAA"/>
+                                    </FormattedString>
+                                </Label.FormattedText>
+                            </Label>
+
+                            <!-- Date -->
+                            <Label FontSize="13">
+                                <Label.FormattedText>
+                                    <FormattedString>
+                                        <Span Text="🗓 " TextColor="#F5C518"/>
+                                        <Span Text="{Binding EventDate, StringFormat='{0:MMMM dd, yyyy}'}"
+                                              TextColor="#AAAAAA"/>
+                                    </FormattedString>
+                                </Label.FormattedText>
+                            </Label>
+
+                            <!-- Divider -->
+                            <BoxView HeightRequest="1" Color="#333333" Margin="0,4"/>
+
+                            <!-- ACTION BUTTONS -->
+                            <Grid ColumnDefinitions="*,*,*" ColumnSpacing="8">
+
+                                <!-- EDIT -->
+                                <Button Grid.Column="0"
+                                        Text="✏️ Edit"
+                                        BackgroundColor="#F5C518"
+                                        TextColor="#1A1A1A"
+                                        FontAttributes="Bold"
+                                        CornerRadius="8"
+                                        HeightRequest="38"
+                                        FontSize="12"
+                                        Command="{Binding Source={RelativeSource AncestorType={x:Type ContentPage}}, Path=BindingContext.EditCommand}"
+                                        CommandParameter="{Binding .}"/>
+
+                                <!-- SOFT DELETE / ARCHIVE -->
+                                <Button Grid.Column="1"
+                                        Text="🗄 Archive"
+                                        BackgroundColor="#2A2A2A"
+                                        TextColor="#F5C518"
+                                        BorderColor="#F5C518"
+                                        BorderWidth="1"
+                                        CornerRadius="8"
+                                        HeightRequest="38"
+                                        FontSize="12"
+                                        Command="{Binding Source={RelativeSource AncestorType={x:Type ContentPage}}, Path=BindingContext.SoftDeleteCommand}"
+                                        CommandParameter="{Binding .}"/>
+
+                                <!-- HARD DELETE -->
+                                <Button Grid.Column="2"
+                                        Text="🗑 Delete"
+                                        BackgroundColor="#2A2A2A"
+                                        TextColor="#EF4444"
+                                        BorderColor="#EF4444"
+                                        BorderWidth="1"
+                                        CornerRadius="8"
+                                        HeightRequest="38"
+                                        FontSize="12"
+                                        Command="{Binding Source={RelativeSource AncestorType={x:Type ContentPage}}, Path=BindingContext.HardDeleteCommand}"
+                                        CommandParameter="{Binding .}"/>
+                            </Grid>
+
+                        </VerticalStackLayout>
+                    </Frame>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+
+    </Grid>
+</ContentPage>

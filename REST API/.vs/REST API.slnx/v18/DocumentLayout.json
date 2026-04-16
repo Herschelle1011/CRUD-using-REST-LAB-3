@@ -1,0 +1,337 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Herschelle\\source\\repos\\.net Maui projects\\REST API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FDC781E9-45DA-AE7B-D69D-9CE8E80562DB}|REST API\\REST API.csproj|c:\\users\\herschelle\\source\\repos\\.net maui projects\\rest api\\rest api\\services\\eventservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDC781E9-45DA-AE7B-D69D-9CE8E80562DB}|REST API\\REST API.csproj|solutionrelative:rest api\\services\\eventservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDC781E9-45DA-AE7B-D69D-9CE8E80562DB}|REST API\\REST API.csproj|c:\\users\\herschelle\\source\\repos\\.net maui projects\\rest api\\rest api\\viewmodels\\archiveviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDC781E9-45DA-AE7B-D69D-9CE8E80562DB}|REST API\\REST API.csproj|solutionrelative:rest api\\viewmodels\\archiveviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDC781E9-45DA-AE7B-D69D-9CE8E80562DB}|REST API\\REST API.csproj|c:\\users\\herschelle\\source\\repos\\.net maui projects\\rest api\\rest api\\model\\events.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDC781E9-45DA-AE7B-D69D-9CE8E80562DB}|REST API\\REST API.csproj|solutionrelative:rest api\\model\\events.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDC781E9-45DA-AE7B-D69D-9CE8E80562DB}|REST API\\REST API.csproj|c:\\users\\herschelle\\source\\repos\\.net maui projects\\rest api\\rest api\\mainpage.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{FDC781E9-45DA-AE7B-D69D-9CE8E80562DB}|REST API\\REST API.csproj|solutionrelative:rest api\\mainpage.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDC781E9-45DA-AE7B-D69D-9CE8E80562DB}|REST API\\REST API.csproj|c:\\users\\herschelle\\source\\repos\\.net maui projects\\rest api\\rest api\\archiveview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDC781E9-45DA-AE7B-D69D-9CE8E80562DB}|REST API\\REST API.csproj|solutionrelative:rest api\\archiveview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDC781E9-45DA-AE7B-D69D-9CE8E80562DB}|REST API\\REST API.csproj|c:\\users\\herschelle\\source\\repos\\.net maui projects\\rest api\\rest api\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDC781E9-45DA-AE7B-D69D-9CE8E80562DB}|REST API\\REST API.csproj|solutionrelative:rest api\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDC781E9-45DA-AE7B-D69D-9CE8E80562DB}|REST API\\REST API.csproj|c:\\users\\herschelle\\source\\repos\\.net maui projects\\rest api\\rest api\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDC781E9-45DA-AE7B-D69D-9CE8E80562DB}|REST API\\REST API.csproj|solutionrelative:rest api\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDC781E9-45DA-AE7B-D69D-9CE8E80562DB}|REST API\\REST API.csproj|c:\\users\\herschelle\\source\\repos\\.net maui projects\\rest api\\rest api\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{FDC781E9-45DA-AE7B-D69D-9CE8E80562DB}|REST API\\REST API.csproj|solutionrelative:rest api\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDC781E9-45DA-AE7B-D69D-9CE8E80562DB}|REST API\\REST API.csproj|c:\\users\\herschelle\\source\\repos\\.net maui projects\\rest api\\rest api\\archiveview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{FDC781E9-45DA-AE7B-D69D-9CE8E80562DB}|REST API\\REST API.csproj|solutionrelative:rest api\\archiveview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDC781E9-45DA-AE7B-D69D-9CE8E80562DB}|REST API\\REST API.csproj|c:\\users\\herschelle\\source\\repos\\.net maui projects\\rest api\\rest api\\appshell.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDC781E9-45DA-AE7B-D69D-9CE8E80562DB}|REST API\\REST API.csproj|solutionrelative:rest api\\appshell.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDC781E9-45DA-AE7B-D69D-9CE8E80562DB}|REST API\\REST API.csproj|c:\\users\\herschelle\\source\\repos\\.net maui projects\\rest api\\rest api\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{FDC781E9-45DA-AE7B-D69D-9CE8E80562DB}|REST API\\REST API.csproj|solutionrelative:rest api\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDC781E9-45DA-AE7B-D69D-9CE8E80562DB}|REST API\\REST API.csproj|c:\\users\\herschelle\\source\\repos\\.net maui projects\\rest api\\rest api\\createview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{FDC781E9-45DA-AE7B-D69D-9CE8E80562DB}|REST API\\REST API.csproj|solutionrelative:rest api\\createview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDC781E9-45DA-AE7B-D69D-9CE8E80562DB}|REST API\\REST API.csproj|c:\\users\\herschelle\\source\\repos\\.net maui projects\\rest api\\rest api\\updateview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{FDC781E9-45DA-AE7B-D69D-9CE8E80562DB}|REST API\\REST API.csproj|solutionrelative:rest api\\updateview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDC781E9-45DA-AE7B-D69D-9CE8E80562DB}|REST API\\REST API.csproj|c:\\users\\herschelle\\source\\repos\\.net maui projects\\rest api\\rest api\\createview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDC781E9-45DA-AE7B-D69D-9CE8E80562DB}|REST API\\REST API.csproj|solutionrelative:rest api\\createview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDC781E9-45DA-AE7B-D69D-9CE8E80562DB}|REST API\\REST API.csproj|c:\\users\\herschelle\\source\\repos\\.net maui projects\\rest api\\rest api\\viewmodels\\updateeventviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDC781E9-45DA-AE7B-D69D-9CE8E80562DB}|REST API\\REST API.csproj|solutionrelative:rest api\\viewmodels\\updateeventviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDC781E9-45DA-AE7B-D69D-9CE8E80562DB}|REST API\\REST API.csproj|c:\\users\\herschelle\\source\\repos\\.net maui projects\\rest api\\rest api\\viewmodels\\createeventviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDC781E9-45DA-AE7B-D69D-9CE8E80562DB}|REST API\\REST API.csproj|solutionrelative:rest api\\viewmodels\\createeventviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDC781E9-45DA-AE7B-D69D-9CE8E80562DB}|REST API\\REST API.csproj|c:\\users\\herschelle\\source\\repos\\.net maui projects\\rest api\\rest api\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDC781E9-45DA-AE7B-D69D-9CE8E80562DB}|REST API\\REST API.csproj|solutionrelative:rest api\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDC781E9-45DA-AE7B-D69D-9CE8E80562DB}|REST API\\REST API.csproj|c:\\users\\herschelle\\source\\repos\\.net maui projects\\rest api\\rest api\\updateview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDC781E9-45DA-AE7B-D69D-9CE8E80562DB}|REST API\\REST API.csproj|solutionrelative:rest api\\updateview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDC781E9-45DA-AE7B-D69D-9CE8E80562DB}|REST API\\REST API.csproj|c:\\users\\herschelle\\source\\repos\\.net maui projects\\rest api\\rest api\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{FDC781E9-45DA-AE7B-D69D-9CE8E80562DB}|REST API\\REST API.csproj|solutionrelative:rest api\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EventService.cs",
+              "DocumentMoniker": "C:\\Users\\Herschelle\\source\\repos\\.net Maui projects\\REST API\\REST API\\Services\\EventService.cs",
+              "RelativeDocumentMoniker": "REST API\\Services\\EventService.cs",
+              "ToolTip": "C:\\Users\\Herschelle\\source\\repos\\.net Maui projects\\REST API\\REST API\\Services\\EventService.cs",
+              "RelativeToolTip": "REST API\\Services\\EventService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T16:47:01.66Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Herschelle\\source\\repos\\.net Maui projects\\REST API\\REST API\\MainPage.xaml",
+              "RelativeDocumentMoniker": "REST API\\MainPage.xaml",
+              "ToolTip": "C:\\Users\\Herschelle\\source\\repos\\.net Maui projects\\REST API\\REST API\\MainPage.xaml",
+              "RelativeToolTip": "REST API\\MainPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-07T03:35:57.807Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ArchiveViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Herschelle\\source\\repos\\.net Maui projects\\REST API\\REST API\\ViewModels\\ArchiveViewModel.cs",
+              "RelativeDocumentMoniker": "REST API\\ViewModels\\ArchiveViewModel.cs",
+              "ToolTip": "C:\\Users\\Herschelle\\source\\repos\\.net Maui projects\\REST API\\REST API\\ViewModels\\ArchiveViewModel.cs",
+              "RelativeToolTip": "REST API\\ViewModels\\ArchiveViewModel.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwBIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T22:24:03.646Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MainViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Herschelle\\source\\repos\\.net Maui projects\\REST API\\REST API\\ViewModels\\MainViewModel.cs",
+              "RelativeDocumentMoniker": "REST API\\ViewModels\\MainViewModel.cs",
+              "ToolTip": "C:\\Users\\Herschelle\\source\\repos\\.net Maui projects\\REST API\\REST API\\ViewModels\\MainViewModel.cs",
+              "RelativeToolTip": "REST API\\ViewModels\\MainViewModel.cs",
+              "ViewState": "AgIAAHcAAAAAAAAAAAAiwIcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T17:03:04.794Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Herschelle\\source\\repos\\.net Maui projects\\REST API\\REST API\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "REST API\\MainPage.xaml.cs",
+              "ToolTip": "C:\\Users\\Herschelle\\source\\repos\\.net Maui projects\\REST API\\REST API\\MainPage.xaml.cs",
+              "RelativeToolTip": "REST API\\MainPage.xaml.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAiwBQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T11:03:55.887Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Herschelle\\source\\repos\\.net Maui projects\\REST API\\REST API\\App.xaml.cs",
+              "RelativeDocumentMoniker": "REST API\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\Herschelle\\source\\repos\\.net Maui projects\\REST API\\REST API\\App.xaml.cs",
+              "RelativeToolTip": "REST API\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T11:09:57.389Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Events.cs",
+              "DocumentMoniker": "C:\\Users\\Herschelle\\source\\repos\\.net Maui projects\\REST API\\REST API\\Model\\Events.cs",
+              "RelativeDocumentMoniker": "REST API\\Model\\Events.cs",
+              "ToolTip": "C:\\Users\\Herschelle\\source\\repos\\.net Maui projects\\REST API\\REST API\\Model\\Events.cs",
+              "RelativeToolTip": "REST API\\Model\\Events.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAwwB4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T11:00:34.292Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ArchiveView.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Herschelle\\source\\repos\\.net Maui projects\\REST API\\REST API\\ArchiveView.xaml.cs",
+              "RelativeDocumentMoniker": "REST API\\ArchiveView.xaml.cs",
+              "ToolTip": "C:\\Users\\Herschelle\\source\\repos\\.net Maui projects\\REST API\\REST API\\ArchiveView.xaml.cs",
+              "RelativeToolTip": "REST API\\ArchiveView.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T22:28:54.703Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AppShell.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Herschelle\\source\\repos\\.net Maui projects\\REST API\\REST API\\AppShell.xaml.cs",
+              "RelativeDocumentMoniker": "REST API\\AppShell.xaml.cs",
+              "ToolTip": "C:\\Users\\Herschelle\\source\\repos\\.net Maui projects\\REST API\\REST API\\AppShell.xaml.cs",
+              "RelativeToolTip": "REST API\\AppShell.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T17:06:23.734Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AppShell.xaml",
+              "DocumentMoniker": "C:\\Users\\Herschelle\\source\\repos\\.net Maui projects\\REST API\\REST API\\AppShell.xaml",
+              "RelativeDocumentMoniker": "REST API\\AppShell.xaml",
+              "ToolTip": "C:\\Users\\Herschelle\\source\\repos\\.net Maui projects\\REST API\\REST API\\AppShell.xaml",
+              "RelativeToolTip": "REST API\\AppShell.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-07T11:09:39.723Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ArchiveView.xaml",
+              "DocumentMoniker": "C:\\Users\\Herschelle\\source\\repos\\.net Maui projects\\REST API\\REST API\\ArchiveView.xaml",
+              "RelativeDocumentMoniker": "REST API\\ArchiveView.xaml",
+              "ToolTip": "C:\\Users\\Herschelle\\source\\repos\\.net Maui projects\\REST API\\REST API\\ArchiveView.xaml",
+              "RelativeToolTip": "REST API\\ArchiveView.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-15T22:24:48.952Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CreateView.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Herschelle\\source\\repos\\.net Maui projects\\REST API\\REST API\\CreateView.xaml.cs",
+              "RelativeDocumentMoniker": "REST API\\CreateView.xaml.cs",
+              "ToolTip": "C:\\Users\\Herschelle\\source\\repos\\.net Maui projects\\REST API\\REST API\\CreateView.xaml.cs",
+              "RelativeToolTip": "REST API\\CreateView.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T11:33:51.636Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CreateEventViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Herschelle\\source\\repos\\.net Maui projects\\REST API\\REST API\\ViewModels\\CreateEventViewModel.cs",
+              "RelativeDocumentMoniker": "REST API\\ViewModels\\CreateEventViewModel.cs",
+              "ToolTip": "C:\\Users\\Herschelle\\source\\repos\\.net Maui projects\\REST API\\REST API\\ViewModels\\CreateEventViewModel.cs",
+              "RelativeToolTip": "REST API\\ViewModels\\CreateEventViewModel.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAgwE0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T16:47:36.259Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CreateView.xaml",
+              "DocumentMoniker": "C:\\Users\\Herschelle\\source\\repos\\.net Maui projects\\REST API\\REST API\\CreateView.xaml",
+              "RelativeDocumentMoniker": "REST API\\CreateView.xaml",
+              "ToolTip": "C:\\Users\\Herschelle\\source\\repos\\.net Maui projects\\REST API\\REST API\\CreateView.xaml",
+              "RelativeToolTip": "REST API\\CreateView.xaml",
+              "ViewState": "AgIAAGUAAAAAAAAAAAAgwHsAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-07T11:07:09.178Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "UpdateView.xaml",
+              "DocumentMoniker": "C:\\Users\\Herschelle\\source\\repos\\.net Maui projects\\REST API\\REST API\\UpdateView.xaml",
+              "RelativeDocumentMoniker": "REST API\\UpdateView.xaml",
+              "ToolTip": "C:\\Users\\Herschelle\\source\\repos\\.net Maui projects\\REST API\\REST API\\UpdateView.xaml",
+              "RelativeToolTip": "REST API\\UpdateView.xaml",
+              "ViewState": "AgIAAHEAAAAAAAAAAAAgwIcAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-07T11:08:10.777Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "UpdateEventViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Herschelle\\source\\repos\\.net Maui projects\\REST API\\REST API\\ViewModels\\UpdateEventViewModel.cs",
+              "RelativeDocumentMoniker": "REST API\\ViewModels\\UpdateEventViewModel.cs",
+              "ToolTip": "C:\\Users\\Herschelle\\source\\repos\\.net Maui projects\\REST API\\REST API\\ViewModels\\UpdateEventViewModel.cs",
+              "RelativeToolTip": "REST API\\ViewModels\\UpdateEventViewModel.cs",
+              "ViewState": "AgIAAFsAAAAAAAAAAAAgwGoAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T17:00:33.471Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "UpdateView.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Herschelle\\source\\repos\\.net Maui projects\\REST API\\REST API\\UpdateView.xaml.cs",
+              "RelativeDocumentMoniker": "REST API\\UpdateView.xaml.cs",
+              "ToolTip": "C:\\Users\\Herschelle\\source\\repos\\.net Maui projects\\REST API\\REST API\\UpdateView.xaml.cs",
+              "RelativeToolTip": "REST API\\UpdateView.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T16:59:15.71Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "MauiProgram.cs",
+              "DocumentMoniker": "C:\\Users\\Herschelle\\source\\repos\\.net Maui projects\\REST API\\REST API\\MauiProgram.cs",
+              "RelativeDocumentMoniker": "REST API\\MauiProgram.cs",
+              "ToolTip": "C:\\Users\\Herschelle\\source\\repos\\.net Maui projects\\REST API\\REST API\\MauiProgram.cs",
+              "RelativeToolTip": "REST API\\MauiProgram.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T11:04:26.546Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\Herschelle\\source\\repos\\.net Maui projects\\REST API\\REST API\\App.xaml",
+              "RelativeDocumentMoniker": "REST API\\App.xaml",
+              "ToolTip": "C:\\Users\\Herschelle\\source\\repos\\.net Maui projects\\REST API\\REST API\\App.xaml",
+              "RelativeToolTip": "REST API\\App.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-07T11:09:51.818Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

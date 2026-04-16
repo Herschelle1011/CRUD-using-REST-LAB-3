@@ -1,0 +1,131 @@
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:vm="clr-namespace:REST_API.ViewModels"
+             xmlns:model="clr-namespace:REST_API.Model"
+             x:Class="REST_API.ArchiveView"
+             Title=""
+             BackgroundColor="#1A1A1A">
+
+
+
+    <Grid RowDefinitions="Auto,*" Padding="20" RowSpacing="16">
+
+        <!-- HEADER -->
+        <VerticalStackLayout Grid.Row="0" Spacing="2">
+            <Label Text="🗄 Archived Events"
+                   FontSize="26"
+                   FontAttributes="Bold"
+                   TextColor="#F5C518"/>
+            <Label Text="Restore or permanently delete archived events."
+                   FontSize="13"
+                   TextColor="#888888"/>
+        </VerticalStackLayout>
+
+        <!-- ARCHIVED LIST -->
+        <CollectionView Grid.Row="1"
+                        ItemsSource="{Binding ArchivedEvents}">
+            <CollectionView.EmptyView>
+                <VerticalStackLayout HorizontalOptions="Center"
+                                     VerticalOptions="Center"
+                                     Spacing="8"
+                                     Margin="0,60,0,0">
+                    <Label Text="📦"
+                           FontSize="48"
+                           HorizontalOptions="Center"/>
+                    <Label Text="No archived events."
+                           TextColor="#666666"
+                           HorizontalOptions="Center"/>
+                </VerticalStackLayout>
+            </CollectionView.EmptyView>
+
+            <CollectionView.ItemTemplate>
+                <DataTemplate x:DataType="model:Events">
+                    <Frame CornerRadius="14"
+                           Padding="16"
+                           BackgroundColor="#242424"
+                           BorderColor="#3A3A3A"
+                           Margin="0,6,0,0">
+                        <VerticalStackLayout Spacing="6">
+
+                            <!-- Title + Archived Badge -->
+                            <Grid ColumnDefinitions="*,Auto">
+                                <Label Text="{Binding EventTitle}"
+                                       FontSize="17"
+                                       FontAttributes="Bold"
+                                       TextColor="#AAAAAA"/>
+                                <Frame Grid.Column="1"
+                                       BackgroundColor="#2A2A2A"
+                                       BorderColor="#555555"
+                                       CornerRadius="8"
+                                       Padding="8,4">
+                                    <Label Text="Archived"
+                                           FontSize="11"
+                                           TextColor="#888888"
+                                           FontAttributes="Bold"/>
+                                </Frame>
+                            </Grid>
+
+                            <!-- Venue -->
+                            <Label FontSize="13">
+                                <Label.FormattedText>
+                                    <FormattedString>
+                                        <Span Text="📍 " TextColor="#555555"/>
+                                        <Span Text="{Binding Venue}" TextColor="#666666"/>
+                                    </FormattedString>
+                                </Label.FormattedText>
+                            </Label>
+
+                            <!-- Date -->
+                            <Label FontSize="13">
+                                <Label.FormattedText>
+                                    <FormattedString>
+                                        <Span Text="🗓 " TextColor="#555555"/>
+                                        <Span Text="{Binding EventDate, StringFormat='{0:MMMM dd, yyyy}'}"
+                                              TextColor="#666666"/>
+                                    </FormattedString>
+                                </Label.FormattedText>
+                            </Label>
+
+                            <!-- Divider -->
+                            <BoxView HeightRequest="1" Color="#333333" Margin="0,4"/>
+
+                            <!-- ACTION BUTTONS -->
+                            <Grid ColumnDefinitions="*,*" ColumnSpacing="10">
+
+                                <!-- RESTORE -->
+                                <Button Grid.Column="0"
+                                        Text="♻️ Restore"
+                                        BackgroundColor="#1A3A1A"
+                                        TextColor="#4ADE80"
+                                        BorderColor="#4ADE80"
+                                        BorderWidth="1"
+                                        CornerRadius="8"
+                                        HeightRequest="40"
+                                        FontSize="13"
+                                        FontAttributes="Bold"
+                                        Command="{Binding Source={RelativeSource AncestorType={x:Type ContentPage}}, Path=BindingContext.RestoreCommand}"
+                                        CommandParameter="{Binding .}"/>
+
+                                <!-- HARD DELETE -->
+                                <Button Grid.Column="1"
+                                        Text="🗑 Delete Forever"
+                                        BackgroundColor="#3A1A1A"
+                                        TextColor="#EF4444"
+                                        BorderColor="#EF4444"
+                                        BorderWidth="1"
+                                        CornerRadius="8"
+                                        HeightRequest="40"
+                                        FontSize="13"
+                                        FontAttributes="Bold"
+                                        Command="{Binding Source={RelativeSource AncestorType={x:Type ContentPage}}, Path=BindingContext.HardDeleteCommand}"
+                                        CommandParameter="{Binding .}"/>
+                            </Grid>
+
+                        </VerticalStackLayout>
+                    </Frame>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+
+    </Grid>
+</ContentPage>
